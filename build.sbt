@@ -64,7 +64,7 @@ val fileDependencies = Seq(
 )
 
 val configDependencies = Seq(
-  "com.github.pureconfig" %% "pureconfig-core" % "0.17.11"
+  "com.github.pureconfig" %% "pureconfig-core" % "0.17.12"
 )
 
 val baseDependencies = Seq(
